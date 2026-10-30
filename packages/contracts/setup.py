@@ -5,6 +5,8 @@ import json
 import pathlib
 import subprocess
 
+import utils.transport
+import utils.session
 PACKAGE = pathlib.Path(__file__).resolve().parent
 PINS = json.loads((PACKAGE / 'foundry.lock').read_text())
 URLS = {
